@@ -11,4 +11,5 @@
 └── data/        # 回放、账本（gitignore）
 ```
 
-第一个：`backpack-hero/`（从 `D:\projects\backpack-hero-aipeiwo` 迁入）。
+第一个：`backpack-hero-aipeiwo/`（从 `D:\projects\backpack-hero-aipeiwo` 迁入）。
+第二个：`y3-kobold4/`（KK/Y3 地图 207866《狗头人战纪4》；只做这一张图，见其 README）。
